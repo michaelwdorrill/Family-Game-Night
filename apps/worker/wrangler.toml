@@ -1,4 +1,5 @@
 name = "family-game-night-api"
+account_id = "4423ae7ab29989bc318c47c9a9723608"  # Home Base; a deploy under another Cloudflare account fails instead of landing there
 main = "src/index.ts"
 compatibility_date = "2026-09-02"
 workers_dev = false
